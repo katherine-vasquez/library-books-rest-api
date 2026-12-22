@@ -1,5 +1,5 @@
 {
-  "name": "library-api",
+  "name": "library-books-rest-api",
   "version": "1.0.0",
   "description": "Small REST API that lists books from a PostgreSQL database",
   "main": "server.js",

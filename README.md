@@ -1,4 +1,4 @@
-# Library API
+# Library Books REST API
 
 A small REST API that returns a list of books stored in PostgreSQL. Built with Node.js and Express.
 
@@ -11,8 +11,8 @@ Node.js, Express 4, PostgreSQL, and node-postgres (`pg`).
 You need Node.js 20.12 or later and PostgreSQL.
 
 ```bash
-git clone https://github.com/katherine-vasquez/library-api-node-postgresql.git
-cd library-api-node-postgresql
+git clone https://github.com/katherine-vasquez/library-books-rest-api.git
+cd library-books-rest-api
 npm install
 cp .env.example .env
 ```
