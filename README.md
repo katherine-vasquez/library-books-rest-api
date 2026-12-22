@@ -57,7 +57,7 @@ db/config.js     Database connection
 db/setup.sql     Table and sample data
 ```
 
-For a larger API with full create, read, update, and delete operations, tests, and documentation, see [full-stack-rest-api](https://github.com/katherine-vasquez/full-stack-rest-api).
+For a larger API with full create, read, update, and delete operations, tests, and documentation, see [blog-posts-rest-api](https://github.com/katherine-vasquez/blog-posts-rest-api).
 
 ## Author
 
