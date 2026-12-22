@@ -1,8 +1,10 @@
+const { existsSync } = require('node:fs');
 const { loadEnvFile } = require('node:process');
 const express = require('express');
 const booksRouter = require('./routes/books');
 
-if (process.env.NODE_ENV !== 'production') {
+// In production, the hosting platform sets the variables, so there is no .env file.
+if (process.env.NODE_ENV !== 'production' && existsSync('.env')) {
   loadEnvFile('.env');
 }
 
@@ -23,5 +25,5 @@ app.get('/', (req, res) => {
 app.use('/api/books', booksRouter);
 
 app.listen(PORT, () => {
-  console.log(`Servidor corriendo en puerto ${PORT}`);
+  console.log(`Server running on port ${PORT}`);
 });
